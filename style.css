@@ -1,0 +1,185 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #ffffff;
+}
+
+/* Fixed top nav similar to reference [web:62][web:70] */
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.top-nav nav a {
+    color: #f0f0f0;
+    margin-left: 18px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+.top-nav nav a:hover,
+.top-nav nav a.active {
+    color: #87CEEB;
+}
+
+/* Big background hero (home) [web:69][web:74] */
+.hero {
+    height: 100vh;
+    background-image: url("bg.jpg"); /* put your campus / hackathon photo here */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Inner pages use same background but smaller height */
+.inner-hero {
+    height: 260px;
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    margin-top: 60px; /* below nav */
+}
+
+/* Dark overlay to make white text readable [web:69][web:72] */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+/* Centered text like your screenshot */
+.hero-center {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffffff;
+    padding: 0 20px;
+}
+
+.hero-center.small {
+    transform: translateY(-40%);
+}
+
+.hero-center h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.hero-center h2 {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.hero-center p {
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Buttons */
+.hero-buttons {
+    margin-top: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 0 8px;
+    padding: 9px 22px;
+    border-radius: 30px;
+    background: #87CEEB;
+    color: #003366;
+    font-weight: bold;
+    border: 2px solid #87CEEB;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #ffffff;
+}
+
+.btn:hover {
+    background: #ffffff;
+    color: #003366;
+}
+
+/* White content card with text */
+.content-card {
+    max-width: 900px;
+    margin: 30px auto 40px auto;
+    background: #ffffff;
+    color: #222222;
+    padding: 24px 26px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.content-card h2 {
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+.content-card h3 {
+    margin-top: 14px;
+    margin-bottom: 6px;
+    color: #004b7a;
+}
+
+.content-card p {
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+.content-card ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.content-card ul li {
+    margin-bottom: 4px;
+}
+
+/* Reference links */
+.links li a {
+    color: #0056b3;
+}
+
+.links li a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px 0 14px 0;
+    font-size: 13px;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.75);
+    margin-top: 20px;
+}
